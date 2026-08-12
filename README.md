@@ -1,17 +1,3 @@
-
-# 📌 About the Project
-
-The **Event Management System** is a web-based application that helps users manage events from one place.
-
-The application is divided into two main parts:
-
-* **Frontend** — Built with React and Vite. This is the part users interact with.
-* **Backend** — Built with Laravel and PHP. This handles the API, authentication, database operations, and business logic.
-
-The project uses **PostgreSQL** for database storage and communicates between the frontend and backend through a **REST API**.
-
----
-
 # 🛠️ Technologies Used
 
 | Part                     | Technology              |
